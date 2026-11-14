@@ -1,0 +1,11 @@
+      .sub { position: absolute; left: 60px; width: 960px; text-align: center; font-weight: 300; font-size: 50px; letter-spacing: -0.02em; color: var(--apoio); opacity: 0; }
+      .motivo { left: 110px; width: 860px; height: 150px; display: flex; align-items: center; gap: 30px; padding: 0 44px; opacity: 0; }
+      .motivo .n { font-weight: 800; font-size: 54px; color: var(--destaque-medio); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+      .motivo .t { font-weight: 800; font-size: 62px; letter-spacing: -0.03em; }
+      .selo { margin-left: auto; padding: 10px 22px 12px; border-radius: 999px; background: var(--destaque-escuro); border: 2px solid var(--destaque-medio); font-weight: 600; font-size: 26px;
+              letter-spacing: 0.08em; text-transform: uppercase; color: var(--destaque); opacity: 0; }
+      .item { left: 110px; width: 860px; height: 120px; display: flex; align-items: center; gap: 26px; padding: 0 30px; opacity: 0; border-radius: 34px; }
+      .item .ico { width: 76px; height: 76px; border-radius: 24px; }
+      .item .ico svg { width: 42px; height: 42px; }
+      .item .t { font-weight: 600; font-size: 42px; letter-spacing: -0.02em; }
+      .item .ok { margin-left: auto; opacity: 0; }

@@ -1,0 +1,22 @@
+{
+  "clipe": "IMG_0001.MOV",
+  "_nota": "Modelo do episodios/<ep>/trechos.json (o scripts/reel/montar-plano.py lê). Cada trecho: inicio e fim são a janela da emenda no bruto (do fim da palavra de antes ao começo da palavra de depois); tirar são os pedaços de dentro que saem (gaguejada, 'é...', palavra repetida); nota diz o que ele fala e o que saiu. A ordem é a do reel, não a do bruto: o gancho pode vir do fim.",
+  "trechos": [
+    {
+      "inicio": [12.40, 12.90],
+      "fim": [18.10, 18.40],
+      "nota": "gancho: a frase mais forte que ele disse, que se sustenta sem contexto"
+    },
+    {
+      "inicio": [20.05, 20.30],
+      "fim": [31.60, 32.10],
+      "nota": "o meio: a ideia, sem a volta que não leva a lugar nenhum (sai o recomeço do meio)",
+      "tirar": [[24.80, 26.10]]
+    },
+    {
+      "inicio": [47.20, 47.50],
+      "fim": [53.80, 54.00],
+      "nota": "fecho: a frase-soco dita por ele (começa no recomeço: sai o 'é... hã...' de antes)"
+    }
+  ]
+}

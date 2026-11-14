@@ -1,0 +1,65 @@
+# Radar do canal: o que o robô lê e quando ele aparece. Roda só na sexta às 22h.
+# Script: marketing/youtube/scripts/radar.py · dados dele: ~/.local/share/radar/
+# Quem preenche na primeira vez é a instalação dos extras, pelo INSTALAR.md (o grupo e as palavras das pilhas). Pode editar à vontade;
+# vale na próxima rodada.
+
+# Nome exato do grupo no WhatsApp do Mac (pode ser um grupo só com ele). O robô lê só este grupo, só
+# leitura. Vazio: o radar avisa e não lê nada.
+grupo_whatsapp = ""
+# Quantos dias do grupo entram no radar. Roda só na sexta: 14 cobre uma sexta perdida com o Mac
+# desligado; o que já entrou nas pilhas não entra de novo.
+dias_grupo = 14
+# Só ler o grupo e guardar nas duas pilhas ([pilhas], abaixo), sem notícia nem pop-up.
+# `so_grupo = false` traz os dois ([noticias] e [popup]).
+so_grupo = true
+
+[pilhas]
+# O grupo em duas pilhas. O que fala do produto vai pros criativos dele
+# (projetos/infoprodutos/<produto>/marketing/do-grupo.md); o resto (a linha pessoal: o que ele vive e
+# mostra no canal) vai pra gravação de domingo (marketing/semanas/do-grupo.md).
+# Sem IA: basta uma das palavras na mensagem ou no título do link. Acento e maiúscula não importam
+# e vale o começo da palavra ("financ" pega finanças e financeiro). "#produto" na mensagem força o
+# produto; "#gravar" força a gravação. Print ou vídeo solto, sem legenda, vai pro produto.
+# A pasta do produto em projetos/infoprodutos/ (ex.: "meu-app"). Vazio: tudo vai pra gravação.
+produto = ""
+# As palavras que mandam pro produto: o nome dele, o assunto, os concorrentes (as mesmas de
+# <produto>/marketing/concorrentes.md) e "anuncio", "criativo".
+palavras_produto = [
+  "anuncio", "criativo",
+]
+
+[popup]
+# Fora destas horas o robô coleta, mas não abre pop-up (início, fim).
+silencio = [23, 7]
+# O primeiro pop-up do dia sai sempre. Depois, só com link novo no grupo e
+# com pelo menos este intervalo desde o último.
+intervalo_horas = 3
+
+[noticias]
+# Só com `so_grupo = false`. Os temas do canal dele: o que ele quer acompanhar pra comentar.
+dias = 2
+por_fonte = 5
+# Buscas no Google Notícias (traz muita polêmica e barulho; prefira os feeds abaixo).
+google_news = []
+# Newsletters, blogs e comunidades (RSS). Olha os últimos `dias_newsletters`.
+dias_newsletters = 7
+feeds = [
+  # { nome = "Nome da fonte", url = "https://exemplo.com/feed" },
+]
+# Canais do YouTube que ele segue: os vídeos novos de cada um. Mandou canal no grupo, entra aqui
+# (o id sai com: yt-dlp --flat-playlist -J --playlist-items 1 "<link do canal>/videos").
+dias_canais = 14
+canais_youtube = [
+  # { nome = "Nome do canal", id = "UC..." },
+]
+# Busca dos vídeos mais novos no YouTube (os temas do canal).
+youtube = []
+
+[ia]
+# Desligada: robô não usa IA (nenhuma chave de API). O que vale gravar sai na sessão, no /semana,
+# com ele. O robô só junta o grupo e as notícias.
+ligada = false
+modelo = "claude-opus-5-5"
+esforco = "low"
+# Teto de chamadas por dia. Só chama quando tem coisa nova (grupo ou notícia do dia).
+max_por_dia = 6

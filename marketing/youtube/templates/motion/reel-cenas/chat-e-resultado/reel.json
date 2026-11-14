@@ -1,0 +1,27 @@
+{
+  "titulo": "Reel chat e resultado",
+  "_nota": "Modelo: duas cenas cheias (o chat com a resposta digitada e enviada; o cartão do resultado com a barra enchendo); o resto é ele, só com legenda. Cada deixa: [nome, as palavras da fala sem acento e sem pontuação, qual delas marca o tempo (0 = a primeira)], na ordem da fala, na transcrição literal da base. Trocar todas pelas palavras do reel novo. 'correcoes': [o que o Whisper escreveu, [o certo, palavra por palavra; null junta com a anterior]]. Sem número na tela se ele não falou o número.",
+  "deixas": [
+    ["gancho", "primeiras palavras do gancho", 0],
+    ["gancho_fim", "fim do gancho", 0],
+    ["abre_cena1", "onde a primeira cena abre", 0],
+    ["titulo1", "onde a frase da cena entra", 0],
+    ["chave1", "a palavra chave da cena", 0],
+    ["digita", "onde a resposta comeca a ser digitada", 0],
+    ["envia", "onde a resposta sai", 0],
+    ["fecha_cena1", "onde a primeira cena fecha", 0],
+    ["abre_cena2", "onde a segunda cena abre", 0],
+    ["resposta", "a resposta do outro lado", 0],
+    ["titulo2", "onde o resultado entra", 0],
+    ["barra", "onde a barra enche", 0],
+    ["chave2", "a palavra do resultado", 0],
+    ["detalhe", "onde o detalhe aparece", 0],
+    ["fecha_cena2", "onde a segunda cena fecha", 0],
+    ["zoom_a", "primeira frase forte do fim", 0],
+    ["zoom_b", "volta ao quadro aberto", 0],
+    ["zoom_c", "a frase-soco", 0]
+  ],
+  "correcoes": [],
+  "destaques": ["gancho", "chave1", "chave2", "zoom_c"],
+  "outro": {"segundos": 2.6, "linhas": ["curte e manda pra quem", "<b>precisa</b> ver isso"]}
+}

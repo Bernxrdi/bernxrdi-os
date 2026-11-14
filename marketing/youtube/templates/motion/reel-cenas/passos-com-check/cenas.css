@@ -1,0 +1,4 @@
+      .passo { left: 90px; width: 900px; height: 150px; display: flex; align-items: center; gap: 28px; padding: 0 40px; opacity: 0; }
+      .passo .n { font-weight: 800; font-size: 54px; color: var(--destaque-medio); font-variant-numeric: tabular-nums; }
+      .passo .t { font-weight: 800; font-size: 46px; letter-spacing: -0.025em; }
+      .passo .ok { margin-left: auto; opacity: 0; flex: none; }

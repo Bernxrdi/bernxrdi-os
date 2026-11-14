@@ -1,0 +1,16 @@
+{
+  "titulo": "Reel passos com check",
+  "_nota": "Modelo: os passos em cena, rosto no gancho e na frase final; final em motion. Deixas como no chat-e-resultado/reel.json: trocar pelas palavras do reel novo.",
+  "deixas": [
+    ["gancho", "primeiras palavras do gancho", 0],
+    ["passo1", "onde o primeiro passo entra", 0],
+    ["check1", "onde o primeiro passo se cumpre", 0],
+    ["passo2", "onde o segundo passo entra", 0],
+    ["check2", "onde o segundo passo se cumpre", 0],
+    ["fecha_cena", "onde a cena fecha", 0],
+    ["final", "a frase final", 0]
+  ],
+  "correcoes": [],
+  "destaques": ["gancho", "check2"],
+  "outro": {"segundos": 2.6, "linhas": ["curte e manda pra quem", "<b>precisa</b> ver isso"]}
+}

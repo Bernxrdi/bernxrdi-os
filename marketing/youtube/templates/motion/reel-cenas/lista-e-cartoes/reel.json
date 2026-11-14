@@ -1,0 +1,25 @@
+{
+  "titulo": "Reel lista e cartões",
+  "_nota": "Modelo: rosto no gancho, a lista acendendo item por item (cada item na sua deixa), rosto, os dois cartões trocando de lugar; final em motion. Deixas como no chat-e-resultado/reel.json: trocar pelas palavras do reel novo.",
+  "deixas": [
+    ["gancho", "primeiras palavras do gancho", 0],
+    ["titulo", "a palavra do tema", 0],
+    ["subtitulo", "onde entra a linha de apoio", 0],
+    ["item1", "o primeiro item", 0],
+    ["item2", "o segundo item", 0],
+    ["item3", "o terceiro item", 0],
+    ["item4", "o quarto item", 0],
+    ["item5", "o quinto item", 0],
+    ["junta", "onde tudo se junta", 0],
+    ["chave_junta", "a palavra da juncao", 0],
+    ["fecha_cena1", "onde a primeira cena fecha", 0],
+    ["zoom_a", "a frase forte no rosto", 0],
+    ["abre_cena2", "onde a segunda cena abre", 0],
+    ["titulo2", "onde o titulo dos cartoes entra", 0],
+    ["chave2", "a palavra que mais pesa", 0],
+    ["final", "a ultima palavra da fala", 0]
+  ],
+  "correcoes": [],
+  "destaques": ["gancho", "titulo", "chave_junta", "final"],
+  "outro": {"segundos": 2.6, "linhas": ["curte e manda pra quem", "<b>precisa</b> ver isso"]}
+}
